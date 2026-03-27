@@ -1,3 +1,2 @@
-AB Testing Analysis - is a document for the testing and explanations of my findings
-Docs for where I prepared the testing - I have BigQ aggregation that I used in my testing - I recommend to check this file first, or look side by side with A/B Testing Analysis, as in the google docs the thought process is visible in numbers and testing. 
-Then the whole thing is explained in A/B Testing Analysis.
+AB Testing Analysis is a Google Sheets document where I did all my calculations, visible step by step- except the BigQ aggregation, which is linked on the page there though. Everything is potentially understood by just checking this file, however, I made a Google Docs file with further explanations to what I did.
+My thought process and further explanations is on A/B Testing Analysis Presentation file in Google Docs. It could give further insight to what I did, but it is not necessarily important to interpet the results. 
