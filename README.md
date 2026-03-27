@@ -1,2 +1,3 @@
+I added a new file AB TESTING CORRECT, to have both of the documents I made organised in the same folder. Apologies about the mess.
 AB Testing Analysis is a Google Sheets document where I did all my calculations, visible step by step- except the BigQ aggregation, which is linked on the page there though. Everything is potentially understood by just checking this file, however, I made a Google Docs file with further explanations to what I did.
 My thought process and further explanations is on A/B Testing Analysis Presentation file in Google Docs. It could give further insight to what I did, but it is not necessarily important to interpet the results. 
